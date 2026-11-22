@@ -20,7 +20,7 @@ export default function HomePage() {
             "Private balconies",
             "24h concierge"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/still-life-spa_23-2148000417.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/still-life-spa_23-2148000417.jpg?_wi=1"
           imageAlt="indoor pool with palm trees"
           cta={{
             text: "Reserve a suite",
@@ -73,7 +73,7 @@ export default function HomePage() {
             {
               title: "Wellness Spa",
               description: "Thermal baths, sauna rituals, and signature treatments for complete relaxation.",
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-spa_23-2148000417.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-spa_23-2148000417.jpg?_wi=2",
               imageAlt: "indoor pool with palm trees"
             }
           ]}
