@@ -38,11 +38,11 @@ export default function HomePage() {
           note="Passionate about creating beautiful outdoor spaces"
           items={[
             {
-              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp",
+              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp?_wi=2",
               imageAlt: "Reyes Landscaping LLC project work"
             },
             {
-              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg",
+              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg?_wi=2",
               imageAlt: "Reyes Landscaping LLC professional landscape team"
             }
           ]}
