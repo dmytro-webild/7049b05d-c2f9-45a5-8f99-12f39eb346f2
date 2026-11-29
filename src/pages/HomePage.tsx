@@ -33,7 +33,7 @@ export default function HomePage() {
         <AboutArchCurve
           title="Fifty years of care"
           label="Founded in 1974 with classic European charm"
-          placeTitle="City Center"
+          placeTitle="QA Heading 1129"
           description="Founded in 1974, Grand Hotel balances classic European architecture with modern amenities, 24-hour concierge care, soundproofed suites, and refined city elegance."
           note="5 Star luxury since 1974"
           items={[
