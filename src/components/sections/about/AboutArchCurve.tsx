@@ -23,17 +23,15 @@ type AboutArchCurveProps = {
 
 const EASE: [number, number, number, number] = [0.25, 1, 0.5, 1];
 
-const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
-
 const AboutArchCurve = ({
-  title = "Three reasons to stay",
-  label = "A place to return to, year after year",
-  placeTitle = "By the sea",
-  description = "A small house on the Ribera, two minutes from the beach and the lanes of old Sitges, with Barcelona forty minutes up the coast.",
-  note = "A house, not a hotel",
+  title = "Our Story",
+  label = "Over 10 years of quality landscaping services",
+  placeTitle = "Reyes Landscaping LLC",
+  description = "At Reyes Landscaping LLC, we've been providing top-quality landscaping services for over 10 years. Our founder, Jose, started the business in Northern Colorado and has since grown it into one of the most respected landscaping companies in the area. We believe you the client comes first from our initial meeting, through the design process and to final completion.",
+  note = "Passionate about creating beautiful outdoor spaces",
   items = [
-    { imageSrc: px(9500327), imageAlt: "Bay with white houses and boats" },
-    { imageSrc: px(31711941), imageAlt: "White terraces above the sea" },
+    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp", imageAlt: "Reyes Landscaping LLC project work" },
+    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg", imageAlt: "Reyes Landscaping LLC professional landscape team" },
   ],
   className,
 }: AboutArchCurveProps) => {
