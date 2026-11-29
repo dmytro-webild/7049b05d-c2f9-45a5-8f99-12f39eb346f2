@@ -31,19 +31,19 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
         <AboutArchCurve
-          title="Fifty years of care"
-          label="Founded in 1974 with classic European charm"
-          placeTitle="QA Heading 1129"
-          description="Founded in 1974, Grand Hotel balances classic European architecture with modern amenities, 24-hour concierge care, soundproofed suites, and refined city elegance."
-          note="5 Star luxury since 1974"
+          title="Our Story"
+          label="Over 10 years of quality landscaping services"
+          placeTitle="Reyes Landscaping LLC"
+          description="At Reyes Landscaping LLC, we've been providing top-quality landscaping services for over 10 years. Our founder, Jose, started the business in Northern Colorado and has since grown it into one of the most respected landscaping companies in the area. We believe you the client comes first from our initial meeting, through the design process and to final completion."
+          note="Passionate about creating beautiful outdoor spaces"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/filling-document-reception_1098-18003.jpg",
-              imageAlt: "Filling document on reception"
+              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp",
+              imageAlt: "Reyes Landscaping LLC project work"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-breakfast-sandwiches-bed-with-fried-egg-toast-with-copy-space_23-2148797028.jpg",
-              imageAlt: "Top view of breakfast sandwiches on bed with fried egg and toast with copy space"
+              imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg",
+              imageAlt: "Reyes Landscaping LLC professional landscape team"
             }
           ]}
         />
