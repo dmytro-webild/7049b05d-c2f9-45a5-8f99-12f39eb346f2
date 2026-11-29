@@ -88,7 +88,7 @@ export default function HomePage() {
 
       <div id="metrics-plus-count" data-webild-section="MetricsPlusCount" data-webild-section-id="MetricsPlusCount-1" data-section="metrics-plus-count">
         <MetricsPlusCount
-          title="Built for comfort"
+          title="QA Stats 1129"
           ariaLabel="Key performance metrics for Grand Hotel"
           items={[
             {
