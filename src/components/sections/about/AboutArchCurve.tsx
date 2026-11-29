@@ -30,8 +30,8 @@ const AboutArchCurve = ({
   description = "At Reyes Landscaping LLC, we've been providing top-quality landscaping services for over 10 years. Our founder, Jose, started the business in Northern Colorado and has since grown it into one of the most respected landscaping companies in the area. We believe you the client comes first from our initial meeting, through the design process and to final completion.",
   note = "Passionate about creating beautiful outdoor spaces",
   items = [
-    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp", imageAlt: "Reyes Landscaping LLC project work" },
-    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg", imageAlt: "Reyes Landscaping LLC professional landscape team" },
+    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/2021-10-08%20(1).webp?_wi=1", imageAlt: "Reyes Landscaping LLC project work" },
+    { imageSrc: "https://img1.wsimg.com/isteam/ip/747426d0-2924-46ec-ba65-7017a220b1bd/87169582_1208308962713207_3301113504383107072_.jpg?_wi=1", imageAlt: "Reyes Landscaping LLC professional landscape team" },
   ],
   className,
 }: AboutArchCurveProps) => {
